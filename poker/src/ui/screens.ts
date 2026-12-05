@@ -36,7 +36,7 @@ export class Screens {
       .map((c) => `<button class="pcardc" data-id="${c.id}">
           <div class="bubble"></div>
           <div class="face"><img src="${portraitBase}${c.id}.png" alt="" draggable="false"></div>
-          <div class="pname">${c.name}</div>
+          <div class="pname">${c.name}</div>${c.fullName ? `<div class="pfull">${c.fullName}</div>` : ''}
           <div class="tick">✓</div>
         </button>`)
       .join('');

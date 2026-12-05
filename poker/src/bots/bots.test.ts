@@ -241,8 +241,8 @@ describe('Bot', () => {
     expect(again.stats.iq).toBe(characterById('sal').iq);
   });
 
-  it('has twelve characters with every type represented', () => {
-    expect(CHARACTERS).toHaveLength(12);
+  it('has thirteen characters with every type represented', () => {
+    expect(CHARACTERS).toHaveLength(13);
     for (const t of ['nit', 'tourist', 'calculator', 'pro'] as BotType[]) {
       expect(CHARACTERS.filter((c) => c.type === t).length, t).toBeGreaterThanOrEqual(2);
     }

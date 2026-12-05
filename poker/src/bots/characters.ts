@@ -22,6 +22,8 @@ export interface Character {
   /** What he says on the pick screen to get picked, when picked, and when dropped. */
   pitch: string[];
   picked: string;
+  /** A longer name for the pick screen and career page, when the plate name is a short form. */
+  fullName?: string;
   dropped: string;
 }
 
@@ -38,6 +40,7 @@ export const CHARACTERS: Character[] = [
   { id: 'sal', name: 'Jack', type: 'tourist', iq: 30, read: 24, clarityBase: 16, bio: 'Sixteen. Thinks he is the best player at the table. Would like to know where the snacks are.', aiStance: 'anti', talk: 1.3, trash: 1.1, pitch: ['Pick me. I’m sixteen and I’ve never lost. Not true. Pick me.', 'Respectfully, pick me, sir.', 'Are there snacks? Pick me anyway.'], picked: 'Yes! Okay. Okay. Where are the pretzels.', dropped: 'That’s fair. Respectfully, it’s not.' },
   { id: 'nadia', name: 'David', type: 'pro', iq: 94, read: 84, clarityBase: 26, bio: 'Financial services. The hottest head at the table. Has a policy about checking.', aiStance: 'pro', talk: 1.3, trash: 1.9, temper: 2, pitch: ['Pick me. Do NOT pick Tim.', 'Pick me or I’m telling your wife.', 'Nobody checks at my table. Policy.'], picked: 'Correct. First correct thing you’ve done.', dropped: 'Unbelievable. UNBELIEVABLE.' },
   { id: 'jimmy', name: 'Bruce', type: 'pro', iq: 82, read: 90, clarityBase: 22, bio: 'Drove an hour to be tired here instead of at home. Never raises his voice; never misses. Loves the free market, the layoffs, and the machines that will replace you.', aiStance: 'pro', talk: 1.1, trash: 1.3, pitch: ['Pick me. I drove seventy minutes for this. Make it mean something.', 'I’ve got one joke tonight. It’s about you.', 'I’m tired, it’s late, and I’d still beat you. Deal.'], picked: 'Good. I was leaving at ten regardless.', dropped: 'Fine. Shorter night. Thank you, honestly.' },
+  { id: 'garage', name: 'Garage Guy', fullName: 'That guy that used to live in David’s garage', type: 'calculator', iq: 62, read: 46, clarityBase: 20, bio: 'Lived in David’s garage for a while. Nobody is sure when he left, or if. Grateful, finally, to be in the game.', aiStance: 'meh', talk: 0.8, trash: 0.6, pitch: ['Pick me. I waited the whole time. I was in the garage. I’m here now.', 'Finally. The game is complete now. You can tell everyone that.', 'I was disappointed not to be in from the start. I’m not disappointed now. Pick me.'], picked: 'Thank you. Thank you. That’s all of us, then. Finally.', dropped: 'That’s fine. I’ll be in the garage. I know the way.' },
 ];
 
 /** The one format: you pick five men from the roster. */

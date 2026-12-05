@@ -66,13 +66,13 @@ scripts; rebuild them from the tests when needed.
 
 ## The game, as it stands
 
-One format, Poker Night: pick any five of the twelve men on the home screen, everyone starts with
+One format, Poker Night: pick any five of the thirteen men on the home screen, everyone starts with
 $10,000, blinds 50/100 rising every eight hands, antes from level four, until one man has
 everything or you bust. No table tiers (Kids Table, Adult Table and Real Poker were built and
 removed). Skynet, Dave's android, deals and vaporises whoever busts.
 
 **Screens.** A skippable intro video plays once per visit over the home screen. The home screen is
-a horizontal carousel of the twelve men (big cards, scroll-snap, gold arrow buttons, mouse wheel;
+a horizontal carousel of the thirteen men (big cards, scroll-snap, gold arrow buttons, mouse wheel;
 one nudge out and back when it appears so it reads as scrollable). One man pitches at a time and
 only men on screen pitch, so it never scrolls on its own. The footer has the name entry, Deal,
 Career and Settings. In the game: a fixed camera well above the rail looking down about 48
@@ -141,6 +141,7 @@ rises and falls (pros barely tilt, nits stay tilted).
 | sal | Jack | tourist | 30 | 24 | 16 | 1.3 | 1.1 |
 | nadia | David | pro | 94 | 84 | 26 | 1.3 | 1.9 |
 | jimmy | Bruce | pro | 82 | 90 | 22 | 1.1 | 1.3 |
+| garage | Garage Guy (full name on the pick screen and career: That guy that used to live in David's garage; `fullName`) | calculator | 62 | 46 | 20 | 0.8 | 0.6 |
 
 The ids never change (saves, memories and portrait file names depend on them). `talk` is how often
 a man speaks and lands in exchanges; `trash` how often he needles and how often Bruce butts in.
@@ -252,6 +253,13 @@ allowed, no slurs. `{target}` and `{hand}` are substituted.
   where the snacks are. Never cast in unpinned "my wife" exchanges.
 - **David** (nadia): hothead, the castration policy for checking (`targetChecks`), hummus and
   pretzels, tilts twice as hard. The old jokes, with pliers.
+- **Garage Guy** (garage): grateful to finally be in the game, which is now complete; was
+  disappointed not to be in from the start, is not disappointed now, says so constantly. Lived in
+  David's garage (the door has a sound, pretzels came under it). Everyone nearly calls him Bryan
+  ("Bri… Garage Guy"), the running joke being a real Bryan who was left out of the game and
+  complains about it; Bryan is never a character, so lines may name him freely. Portrait pending:
+  prompt given to the owner (60s, white crew cut, small round glasses, white T-shirt); the drawn
+  placeholder shows until `public/portraits/garage.png` lands.
 - **Bruce** (jimmy): dry, snide, never angry; the commute (Route 3, 93, seventy minutes), tired and
   wants to go home, praises capitalism, layoffs and AI taking jobs. Butts in with 37 interjections.
 - **Skynet** (dealer): an android sent to end everyone, barely hiding it; misquotes the classics

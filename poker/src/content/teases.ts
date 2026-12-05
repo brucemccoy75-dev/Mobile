@@ -124,6 +124,17 @@ export const TEASES: Record<string, string[]> = {
     'David just lost a hand and the pretzels are about to hear about it.',
     'David, you yelled at a check and then did that.',
   ],
+  // Garage Guy: everyone nearly calls him Bryan.
+  garage: [
+    'Nice fold, Bri… Garage Guy. Nice fold, Garage Guy.',
+    'Bryan, you… sorry. Garage Guy. You can’t bet like that. Bryan couldn’t either.',
+    'Easy there, Bri… no. Garage Guy. Easy, Garage Guy.',
+    'Garage Guy, you play exactly like a guy who wasn’t here for the first forty games.',
+    'Somebody tell Bri… tell Garage Guy the blinds went up. He was in the garage for that part.',
+    'Garage Guy, you’re grateful. We get it. Fold grateful.',
+    'That was a Bryan move, Garage Guy. I mean it as a compliment. Bryan’s not here.',
+    'Garage Guy, the game was complete before you. We just didn’t say it out loud.',
+  ],
   // Bruce: the commute, tired, layoffs, loves the machines.
   jimmy: [
     'Bruce, that fold took longer than your commute.',

@@ -1035,6 +1035,49 @@ export const CONVERSATIONS: Conversation[] = [
     ['A', 'I said yes. And I kept walking. He asked if I knew. I did know. I know most of the time what time it is, {B}. He didn’t ask me to share it.'],
   ] },
 
+  // ---- Garage Guy: grateful to be in; everyone nearly calls him Bryan -----------------------------
+  { tag: 'office', who: { B: ['garage'] }, lines: [
+    ['A', 'Hey, Bri… Garage Guy. Garage Guy. You want a water?'],
+    ['B', 'I’d love a water. Thank you. And thank you for the seat. I was disappointed not to be here at the start.'],
+    ['A', 'You’ve said.'],
+    ['B', 'I’m not disappointed now. I want that on the record too.'],
+  ] },
+  { tag: 'office', who: { A: ['garage'] }, lines: [
+    ['A', 'The game’s complete now. Everyone’s in. Dave can say it.'],
+    ['B', 'Who’s everyone?'],
+    ['A', 'Everyone who should be. I’m the last one. I counted. From the garage. I had time.'],
+  ] },
+  { tag: 'office', who: { A: ['nadia'], B: ['garage'] }, lines: [
+    ['A', 'How long were you in my garage, exactly.'],
+    ['B', 'Through the early seasons. I heard every game. I heard the laser.'],
+    ['A', 'That’s years.'],
+    ['B', 'It’s a good garage, David. The door has a sound. I’d know it anywhere. I’m here now.'],
+  ] },
+  { tag: 'office', who: { A: ['jimmy'], B: ['garage'] }, lines: [
+    ['A', 'Bryan. Sorry. Garage Guy. What did you do out there all that time?'],
+    ['B', 'Waited, mostly. Folded laundry. Listened. Thought about what I’d say when I got in.'],
+    ['A', 'And?'],
+    ['B', 'Thank you. That’s what I’d say. I’ve been saying it. I’ll keep saying it.'],
+  ] },
+  { tag: 'office', who: { A: ['trish'], B: ['garage'] }, lines: [
+    ['A', 'Garage Guy. Did you ever meet Bryan?'],
+    ['B', 'No. Is he coming?'],
+    ['A', 'No.'],
+    ['B', 'Then the game’s complete. That’s what I thought. Thank you.'],
+  ] },
+  { tag: 'office', who: { A: ['sal'], B: ['garage'] }, lines: [
+    ['A', 'Sir, were you really in the garage the whole time?'],
+    ['B', 'The whole time, Jack. I was disappointed about it. I’m not now.'],
+    ['A', 'Did you have snacks out there?'],
+    ['B', 'I had what came under the door. Mostly pretzels. David’s a generous man with a pretzel.'],
+  ] },
+  { tag: 'office', who: { A: ['dolores'], B: ['garage'] }, lines: [
+    ['A', 'Bri… Garage Guy. You ever keep bees?'],
+    ['B', 'There were some in the garage. We had an arrangement.'],
+    ['A', 'What kind of arrangement?'],
+    ['B', 'They stayed on their side. I stayed on mine. Like me and the game, for a while. That’s over now. Thank you.'],
+  ] },
+
   // ---- after Skynet vaporises somebody: concern, briefly, then snacks ----------------------------
   { tag: 'kill', lines: [
     ['A', 'Did. Did {gone} just get lasered.'],
@@ -1134,6 +1177,8 @@ export const INTERJECTIONS: Interjection[] = [
   // Menafee
   { who: 'jimmy', at: ['ulrich'], s: 'Menafee makes a good point. Best thing anybody’s said all night.' },
   { who: 'jimmy', at: ['ulrich'], s: 'Leave Menafee alone. He’s the only one here whose job is safe.' },
+  { who: 'jimmy', at: ['garage'], s: 'Bryan’s been in that garage three years and he’s still the most grateful man I know. Sorry. Garage Guy.' },
+  { who: 'jimmy', at: ['garage'], s: 'Good talk, Garage Guy. The game was complete when you walked in, apparently. Nobody told the rest of us.' },
   // Anybody, by theme
   { who: 'jimmy', tag: 'office', s: 'Great story, {them}. A machine could have told it faster, and it wouldn’t have needed the chair.' },
   { who: 'jimmy', tag: 'office', s: 'This is why the layoffs are necessary. Not that you’re on the list, {them}. You’re on a different list.' },

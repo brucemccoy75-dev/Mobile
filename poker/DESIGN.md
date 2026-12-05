@@ -20,7 +20,7 @@ Build progress: steps 1 to 6 of section 10 are implemented and live at https://b
 | Variant | No-Limit Texas Hold'em only |
 | Format | 6-max sit-and-go: you + 5 bots. Ends when you bust or win |
 | Stacks / blinds | 10,000 chips. Blinds 50/100. Levels rise every 8 hands. Antes from level 4. No rebuys |
-| Format | One format, *Poker Night*: you pick any five of the twelve men on the home screen. No table tiers (the Kids Table / Adult Table / Real Poker split was built and then removed) |
+| Format | One format, *Poker Night*: you pick any five of the thirteen men on the home screen. No table tiers (the Kids Table / Adult Table / Real Poker split was built and then removed) |
 | Dealer | Skynet, Dave's android. Deals, misquotes science fiction, and vaporises whoever busts (red laser, puff of smoke, chair stays empty) |
 | Bots | Fixed named roster of twelve, modelled on the real crew. You seat five |
 | Persistence | Device only (browser storage). No accounts |
@@ -93,7 +93,7 @@ One engine, parameterized by type and stats.
 
 ## 5. Roster
 
-Twelve named men, modelled on the real crew: two nits (David Sr, Paul), five tourists (Kevin, Tim, Luca, Jack, Menafee), two calculators (Jonathan, Will) and three pros (Bawb, David, Bruce), each with a bio, portrait, voice and stat baselines (the table is in `HANDOFF.md`). You pick five on the home screen; each man pitches to be picked. Menafee never shows up: his seat is an empty chair that people talk to. Skynet is the dealer.
+Thirteen named men, modelled on the real crew: two nits (David Sr, Paul), five tourists (Kevin, Tim, Luca, Jack, Menafee), three calculators (Jonathan, Will, Garage Guy) and three pros (Bawb, David, Bruce), each with a bio, portrait, voice and stat baselines (the table is in `HANDOFF.md`). You pick five on the home screen; each man pitches to be picked. Menafee never shows up: his seat is an empty chair that people talk to. Skynet is the dealer.
 
 All thirteen portraits are in (`docs/portraits.md` has the prompts and the green-screen pipeline). Expression variants are the remaining art step.
 
@@ -124,7 +124,7 @@ Display: the speaker's close-up in the picture-in-picture panel down the right s
 ## 7. Screens and flow
 
 1. **Intro** — a short video, skippable, once per visit.
-2. **Home** — the pick screen: all twelve men pitching to be picked, choose five (or Random five), your name, Deal, Career, Settings. There is no separate title screen.
+2. **Home** — the pick screen: all thirteen men pitching to be picked, choose five (or Random five), your name, Deal, Career, Settings. There is no separate title screen.
 3. **Table** — the game on a fixed 1000x460 stage that scales to any screen. Fixed TV camera, the board large at the top, your cards and stack bottom right, action bar bottom left (fold / check-call / bet-raise with a slider and quick sizes), each seat with portrait, name plate and stack in dollars, dealer button, a speaker panel down the right side. A standings card on hand one and whenever the blinds go up. A result card mid-table at the end of each hand showing who showed what and who won. Busted men are vaporised by the dealer.
 4. **Hand replay** — from the pause menu, the last hand with all hole cards and equity per street.
 5. **Results** — finish position, hands played, trophies earned, play again or home.

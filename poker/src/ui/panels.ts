@@ -183,7 +183,7 @@ export class Panels {
       .sort((a, b) => (b.r?.knockouts ?? 0) - (a.r?.knockouts ?? 0) || (b.r?.games ?? 0) - (a.r?.games ?? 0))
       .map(({ c, r }) => `<div class="rival ${r ? '' : 'never'}">
           <img src="${portraitBase}${c.id}.png" alt="" draggable="false">
-          <div class="rname">${c.name}</div>
+          <div class="rname">${c.fullName ?? c.name}</div>
           ${r
             ? `<div class="rrec" title="Nights you finished ahead, nights he did">${r.wins}–${r.losses}</div>
                <div class="rko"><b>${r.knockouts}</b> KO${r.knockouts === 1 ? '' : 's'}</div>
