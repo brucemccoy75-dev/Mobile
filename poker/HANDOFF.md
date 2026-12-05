@@ -257,9 +257,8 @@ allowed, no slurs. `{target}` and `{hand}` are substituted.
   disappointed not to be in from the start, is not disappointed now, says so constantly. Lived in
   David's garage (the door has a sound, pretzels came under it). Everyone nearly calls him Bryan
   ("Bri… Garage Guy"), the running joke being a real Bryan who was left out of the game and
-  complains about it; Bryan is never a character, so lines may name him freely. Portrait pending:
-  prompt given to the owner (60s, white crew cut, small round glasses, white T-shirt); the drawn
-  placeholder shows until `public/portraits/garage.png` lands.
+  complains about it; Bryan is never a character, so lines may name him freely. Portrait done
+  (60s, white crew cut, small round glasses, white T-shirt).
 - **Bruce** (jimmy): dry, snide, never angry; the commute (Route 3, 93, seventy minutes), tired and
   wants to go home, praises capitalism, layoffs and AI taking jobs. Butts in with 37 interjections.
 - **Skynet** (dealer): an android sent to end everyone, barely hiding it; misquotes the classics
